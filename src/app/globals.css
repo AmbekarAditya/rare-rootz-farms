@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-pink: #FF52C1;
+  --brand-pink-soft: #FC65C5;
+  --brand-black: #0A0A0A;
+  --brand-canvas: #F6F6F6;
+  --brand-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F6F6F6;
+  color: #0A0A0A;
+}
+
+body {
+  background-color: #F6F6F6;
+  color: #0A0A0A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for clean industrial kitchen look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F6F6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0A0A0A;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF52C1;
+}
+
+/* Hide scrollbar for category pill strip on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
