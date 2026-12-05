@@ -9,7 +9,7 @@ import {
   X,
 } from "lucide-react";
 import { BrandLogo } from "./BrandLogo";
-import { buildWhatsAppUrl } from "@/lib/constants";
+import { BRAND, buildWhatsAppUrl } from "@/lib/constants";
 
 interface NavbarProps {
   indentCount: number;
@@ -50,7 +50,7 @@ export function Navbar({
             rel="noopener noreferrer"
             className="hidden md:inline-flex items-center gap-1.5 text-[#FF52C1] hover:underline font-bold shrink-0"
           >
-            Kitchen Desk: +91 7709528404
+            Kitchen Desk: {BRAND.phoneDisplay}
           </a>
         </div>
       </div>
@@ -188,7 +188,7 @@ export function Navbar({
               className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-flamingo-gradient text-[#0A0A0A] text-sm font-black border-2 border-[#0A0A0A] shadow-brutal-sm"
             >
               <MessageCircle className="w-4 h-4 stroke-[2.5]" />
-              <span>WhatsApp Order (+91 7709528404)</span>
+              <span>WhatsApp Order ({BRAND.phoneDisplay})</span>
             </a>
           </div>
         </div>

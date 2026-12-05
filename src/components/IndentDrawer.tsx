@@ -363,7 +363,7 @@ export function IndentDrawer({
                   className="w-full py-4 px-5 rounded-2xl bg-flamingo-gradient text-[#0A0A0A] font-display font-black text-base border-2 border-[#0A0A0A] shadow-brutal-sm hover:brightness-105 flex items-center justify-center gap-2.5 transition-all"
                 >
                   <MessageCircle className="w-5 h-5 stroke-[2.5]" />
-                  <span>Send Indent to +91 7709528404</span>
+                  <span>Send Indent to {BRAND.phoneDisplay}</span>
                 </a>
                 <p className="text-[11px] text-center font-bold text-[#0A0A0A]/60">
                   Opens WhatsApp with your itemized kitchen order pre-filled

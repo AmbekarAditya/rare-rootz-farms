@@ -1,4 +1,6 @@
 import React from "react";
+import { Instagram, MessageCircle } from "lucide-react";
+import { BRAND, buildWhatsAppUrl } from "@/lib/constants";
 
 interface BrandLogoProps {
   variant?: "navbar" | "footer" | "badge-xl";
@@ -8,12 +10,36 @@ interface BrandLogoProps {
 export function BrandLogo({ variant = "navbar", className = "" }: BrandLogoProps) {
   if (variant === "badge-xl") {
     return (
-      <div className={`relative inline-flex items-center justify-center ${className}`}>
+      <div
+        className={`relative rounded-full bg-flamingo-gradient border-2 border-[#0A0A0A] shadow-[0_16px_36px_rgba(255,82,193,0.34)] flex flex-col items-center justify-center px-5 py-6 select-none ${className}`}
+      >
         <img
-          src="./rare-rootz-badge.png"
-          alt="Rare Rootz Farm — @rarerootz • +91 7709528404"
-          className="w-full h-full object-contain drop-shadow-[0_16px_36px_rgba(255,82,193,0.32)]"
+          src="./rare-rootz-mark-black.png"
+          alt="Rare Rootz Farm — Farmer & Cart Logo"
+          className="w-[86%] h-auto object-contain"
         />
+
+        <div className="mt-3 flex flex-col items-start gap-1 text-[#0A0A0A]">
+          <a
+            href={BRAND.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-bold hover:underline"
+          >
+            <Instagram className="w-3.5 h-3.5 stroke-[2.3]" />
+            <span>{BRAND.instagramHandle}</span>
+          </a>
+
+          <a
+            href={buildWhatsAppUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-bold hover:underline"
+          >
+            <MessageCircle className="w-3.5 h-3.5 stroke-[2.3]" />
+            <span>{BRAND.phoneDisplay}</span>
+          </a>
+        </div>
       </div>
     );
   }

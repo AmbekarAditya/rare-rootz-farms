@@ -9,7 +9,7 @@ Modern, mobile-first B2B web application built for **Rare Rootz Farm**, a farm-t
 - **Typography:** `Plus Jakarta Sans` (ExtraBold / Black geometric display headings) + `Inter` (clean body copy)
 
 ## Direct Channels Wired Throughout
-- **WhatsApp Business:** `+91 7709528404`
+- **WhatsApp Business:** `+91 99756 68387`
 - **Instagram:** [`@rarerootz`](https://instagram.com/rarerootz)
 
 ## Getting Started

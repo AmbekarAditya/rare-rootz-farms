@@ -1,8 +1,8 @@
 export const BRAND = {
   name: "Rare Rootz Farm",
   shortName: "RARE ROOTZ",
-  phoneDisplay: "+91 7709528404",
-  phoneRaw: "917709528404",
+  phoneDisplay: "+91 99756 68387",
+  phoneRaw: "919975668387",
   instagramHandle: "@rarerootz",
   instagramUrl: "https://instagram.com/rarerootz",
   defaultWhatsAppMessage:
@@ -36,7 +36,7 @@ export const B2B_FAQS = [
   {
     question: "What are your daily order cut-off and morning delivery timings?",
     answer:
-      "Send your daily kitchen indent by 9:00 PM on WhatsApp (+91 7709528404) for guaranteed next-morning delivery between 6:30 AM and 8:30 AM—right before morning prep begins. Early-bird hotel bakery/breakfast drops (6:00 AM) can be scheduled for contract accounts.",
+      "Send your daily kitchen indent by 9:00 PM on WhatsApp (+91 99756 68387) for guaranteed next-morning delivery between 6:30 AM and 8:30 AM—right before morning prep begins. Early-bird hotel bakery/breakfast drops (6:00 AM) can be scheduled for contract accounts.",
   },
   {
     question: "What is the Minimum Order Quantity (MOQ) for commercial kitchens?",

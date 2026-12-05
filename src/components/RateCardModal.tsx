@@ -38,7 +38,7 @@ export function RateCardModal({ isOpen, onClose }: RateCardModalProps) {
       `"${item.gradingSpec}"`,
       `"${item.packOptions}"`,
       `"${item.storageTemp}"`,
-      `"Daily Morning Slab / 7-Day Contract (WhatsApp +91 7709528404)"`,
+      `"Daily Morning Slab / 7-Day Contract (WhatsApp ${BRAND.phoneDisplay})"`,
     ]);
 
     const csvContent =
